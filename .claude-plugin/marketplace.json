@@ -1,0 +1,17 @@
+{
+  "name": "samer-design-skills",
+  "owner": {
+    "name": "Samer Tallauze"
+  },
+  "metadata": {
+    "description": "Resources for human-centered product design and engineering."
+  },
+  "plugins": [
+    {
+      "name": "st-design-toolkit",
+      "source": "./plugins/st-design-toolkit",
+      "description": "38 practical workflows for product design, UX, design systems, research, AI trust and engineering handoff.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "st-design-toolkit",
+  "description": "38 practical workflows for product design, UX, design systems, research, AI trust and engineering handoff.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Samer Tallauze"
+  },
+  "homepage": "https://claude-skills.samertall.com"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claude-skills.samertall.com/sitemap.xml
