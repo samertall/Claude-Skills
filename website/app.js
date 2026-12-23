@@ -29,7 +29,7 @@ function render(){
  $('#saved').setAttribute('aria-pressed',onlySaved);
  $('#saved span').textContent=saved.size;
  $('#total').textContent=items.length;
- $('#status').textContent=items.length+' matching skills';
+ $('#status').textContent=items.length+(items.length===1?' matching skill':' matching skills');
  const visible=expanded?items:items.slice(0,9);
  more.hidden=items.length<=9;
  more.innerHTML=expanded?'Show fewer skills':'Show all '+items.length+' skills '+icon('ChevronDown');
